@@ -1,5 +1,6 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 <p>Hi, I'm Henry, a Software Engineer and Architect passionate about building scalable web and mobile applications. Currently working at a startup, I enjoy solving challenging problems and contributing to innovative solutions.</p>
+<p>✍️ I write about the things I build at <a href="https://henrytsai.dev">henrytsai.dev</a> (中文 / English).</p>
 
 <h3>About Me</h3>
 <p>
